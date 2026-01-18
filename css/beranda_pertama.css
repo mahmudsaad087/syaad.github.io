@@ -1,0 +1,70 @@
+* {
+    font-family: arial;
+    box-sizing: border-box;
+    text-align: center;
+    color: rgb(212, 239, 103);
+    /* text-shadow: -1px 0px black, 0px 1px black, 1px 0px black, -1px 0px black; */
+    text-shadow: -1px 0px black, 0px 1px black, 1px 0px black, -1px 0px black
+    /* -webkit-text-stroke: black; */
+}
+body{
+    background-image: url(../image/gedung_untara.jpg);
+    background-position-y: top;
+    background-position-x: left;
+}
+
+.head img{
+    width: 40%;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.text-list li{
+    list-style-type: none;
+    background-color: rgb(39, 224, 69);
+    margin: 0px 2px;
+    width: fit-content;
+    padding: 10px;
+    border-radius: 5px;
+    display: inline-block;
+}
+.text-list a{
+    text-decoration: none;
+    color: aliceblue ;
+}
+
+.bolt{
+    font-weight: 780;
+    font-size: 15px;
+}
+.text-2 p {
+    line-height: 20px;
+}
+
+
+
+    @media only screen and (min-width:500px){
+        /* .text-1{ */
+            /* color: aqua; */
+            /* font-size: 20px; */
+        /* } */
+           /* color nya gak berubah karena udah ke kunci oleh (*) */
+
+           .bolt{
+            font-size: 20px;
+           }
+
+        .text-1,.text-list{
+            font-size: 25px;
+        }
+        .text-list p{
+            line-height: 30px;
+            font-size: 15px;
+        }
+
+        .head img{
+            width: 200px;
+            margin-top: 40px;
+            text-align: center;
+    }
+}

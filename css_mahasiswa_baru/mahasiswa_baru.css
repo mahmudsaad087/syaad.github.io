@@ -1,0 +1,82 @@
+img{width: 70px; border: solid 1px wheat;}
+* {font-family: arial; box-sizing: border-box;}
+body{background: linear-gradient(to bottom, white 40%,  rgb(155, 205, 240) 60%);
+background-attachment: fixed;}
+/* HEADER */
+.header {
+    background-color: rgb(126, 110, 202);
+    border: 1px solid rgb(126, 110, 202);
+    margin-top: 0%;
+    padding: 5px;
+    background-image: url(../image/Logo_universitas_tangerang_raya.png);
+    background-size: 80px;
+    background-repeat: no-repeat;
+    background-position: 10px;
+}
+.header p {
+    padding-left: 100px;
+}
+/* nav */
+.nav a{
+    text-decoration: none;
+    color: black;
+}
+.nav ul{
+    list-style-type: none;
+    background-color: rgb(196, 196, 196);
+    border: 1px solid rgb(169, 169, 169);
+    margin-top: 0.5%;
+    padding: 10px;
+}
+/* pake ini karena biar nempel ke atas pake si childnya */
+.nav li{
+    display: inline;
+    padding-left: px;
+}
+
+/* CONTEN */
+legend{
+    background:linear-gradient(to right, rgb(161, 151, 36) , rgb(204, 211, 65) );
+    /* dont use nomianal if you wanna that backgprund so luxury */
+    border: solid rosybrown 1px ;
+    border-radius: 3px;
+    padding: 5px;
+    color: aliceblue;
+}
+
+.fieldset-2{
+    background-color: aliceblue;
+    border-radius: 5px;
+}
+.fieldset-2,ul{
+    list-style-type: none;
+    padding-left: 30px;
+}
+.fieldset-2,a{
+    text-decoration: none;
+    color: black;
+}
+.fieldset-2,li{
+    padding: 5px;
+}
+
+.fieldset-1{
+    border-radius: 5px;
+}
+
+table,tr{
+    padding: 10px;
+    border-spacing: 10px;
+}
+
+.head,table{
+    font-size: 20px;
+}
+
+@media only screen and (min-width: 500px){
+    body{
+        /* width: 80%; */
+        /* margin: 0px auto; */
+        text-align: center;
+    }
+}

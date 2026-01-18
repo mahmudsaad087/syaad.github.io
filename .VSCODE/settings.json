@@ -1,0 +1,10 @@
+{
+    "editor.wordWrap": "on",
+    "editor.fontSize": 12,
+    "liveServer.settings.port": 5503,
+    "workbench.colorTheme": "Noctis Obscuro",
+    "workbench.iconTheme": "material-icon-theme"
+    // "diffEditor.wordWrap": "on"
+    // ketika wordrapnya gak idup masuk ke; ctrl+shif+p > preferences: open user settings (json). > masukan wordwrapnya
+    
+}
